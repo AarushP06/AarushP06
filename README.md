@@ -1,29 +1,34 @@
 <h1 align="center">Hi, I'm Aarush Patel 👋</h1>
 
+---
+
 <p align="center">
-  <b>Computer Science Technology student · Cybersecurity &amp; software development</b><br/>
-  Champlain College Saint-Lambert (DEC, 2027) · Brossard, QC · Bilingual EN/FR
+  Computer Science Technology Student at Champlain College Saint-Lambert · Cybersecurity &amp; Software Development
 </p>
 
 <p align="center">
-  <a href="https://aarushp-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aarushp--dev.vercel.app-4ade80?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/aarup2006/"><img src="https://img.shields.io/badge/LinkedIn-aarup2006-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:aarushpatel55823@gmail.com"><img src="https://img.shields.io/badge/Email-aarushpatel55823%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://aarushp-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-4ade80?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/aarup2006/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aarushpatel55823@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-### 🛡️ About me
+## 🛠️ Tech Stack
 
-- 🔐 Focused on **cybersecurity**: authentication and authorization, secrets management, secure deployments and code review
-- 🧩 I build **full-stack apps and microservices** with Java/Spring Boot, ASP.NET Core and React
-- 🏢 Currently on **Notify**, a client project for **Sun Life Financial**
-- 🎓 Planning to study cybersecurity at **Concordia** from Fall 2027
-- 💼 Looking for **software development or security internships** for 2027
+#### Languages
 
----
+<img src="https://skillicons.dev/icons?i=java,cs,python,ts,js,kotlin,swift,php,html,css&perline=10" alt="Languages" />
 
-### 🚀 Featured projects
+#### Frameworks &amp; Technologies
+
+<img src="https://skillicons.dev/icons?i=spring,dotnet,react,angular,nextjs,flask,tailwind&perline=10" alt="Frameworks and technologies" />
+
+#### Cloud, Tools &amp; Databases
+
+<img src="https://skillicons.dev/icons?i=azure,docker,githubactions,linux,raspberrypi,git,github,postgres,mysql,vscode,idea&perline=11" alt="Cloud, tools and databases" />
+
+## 🚀 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -34,24 +39,13 @@
 | [**SwiftRover**](https://github.com/AarushP06/SwiftRover) | Raspberry Pi robot with line following, obstacle avoidance and live MQTT telemetry to a cloud dashboard. | Python, Raspberry Pi, MQTT, Flask |
 | [**Portfolio**](https://github.com/AarushP06/portfolio) | My security-themed portfolio site with strict security headers and an interactive terminal. | Next.js, TypeScript, Tailwind |
 
----
+## 📊 GitHub Analytics
 
-### 🧰 Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,python,flask,ts,js,react,angular,nextjs,tailwind&perline=12" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,azure,docker,githubactions,linux,git,github,raspberrypi&perline=12" alt="Databases, cloud and tools" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AarushP06&theme=github_dark" alt="GitHub stats" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AarushP06&theme=github_dark" alt="Top languages by repo" height="180"/>
 </p>
 
----
-
-### 📊 GitHub stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=AarushP06&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AarushP06&theme=tokyonight&layout=compact&size_weight=0.5&count_weight=0.5" alt="Top languages" height="165"/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AarushP06&theme=github_dark" alt="GitHub contributions" width="90%"/>
 </p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AarushP06&theme=tokyonight" alt="GitHub streak"/>
-
-![Profile views](https://komarev.com/ghpvc/?username=AarushP06&color=4ade80&style=flat-square)
